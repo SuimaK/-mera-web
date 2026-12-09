@@ -1,7 +1,7 @@
 const PREFIX="mera-shell-%2F-mera-web%2F-";
-const CACHE=PREFIX+'8362aa7fefd3413e';
+const CACHE=PREFIX+'0ab29a34fd315ee7';
 const BASE="/-mera-web/";
-const ASSETS=["/-mera-web/assets/index-BG2A2p_z.css","/-mera-web/assets/index-BendVcGr.js","/-mera-web/brand/brand-emblem-original.jpeg","/-mera-web/design/hero-astro.webp","/-mera-web/design/hero-care.webp","/-mera-web/design/hero-food.webp","/-mera-web/design/hero-home.webp","/-mera-web/design/icons.svg","/-mera-web/design/landscape.webp","/-mera-web/design/rose-stone.webp","/-mera-web/icons/icon-180.png","/-mera-web/icons/icon-192.png","/-mera-web/icons/icon-512.png","/-mera-web/icons/maskable-512.png","/-mera-web/index.html","/-mera-web/manifest.webmanifest","/-mera-web/principles.png"];
+const ASSETS=["/-mera-web/apple-touch-icon.png","/-mera-web/assets/index-BG2A2p_z.css","/-mera-web/assets/index-R8K5vmlS.js","/-mera-web/brand/brand-emblem-original.jpeg","/-mera-web/design/hero-astro.webp","/-mera-web/design/hero-care.webp","/-mera-web/design/hero-food.webp","/-mera-web/design/hero-home.webp","/-mera-web/design/icons.svg","/-mera-web/design/landscape.webp","/-mera-web/design/rose-stone.webp","/-mera-web/icons/apple-touch-icon-v2.png","/-mera-web/icons/icon-180.png","/-mera-web/icons/icon-192.png","/-mera-web/icons/icon-512.png","/-mera-web/icons/maskable-512.png","/-mera-web/index.html","/-mera-web/install.html","/-mera-web/manifest.webmanifest","/-mera-web/principles.png"];
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache=await caches.open(CACHE);
   try { await cache.addAll(ASSETS.map(url => new Request(url, {cache:'reload'}))); }

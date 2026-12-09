@@ -1,16 +1,21 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.1",
   "basePath": "/-mera-web/",
   "files": [
+    {
+      "path": "site/apple-touch-icon.png",
+      "bytes": 54007,
+      "sha256": "90a7effd9a6841a276133d8c073c6b275c8f5e4f445cc12f12516163c37d4bf7"
+    },
     {
       "path": "site/assets/index-BG2A2p_z.css",
       "bytes": 9694,
       "sha256": "95a47ecd8ecea2bf1fd178d7d84504aa938497dc65fadff7b4a7969a77afef7b"
     },
     {
-      "path": "site/assets/index-BendVcGr.js",
-      "bytes": 548538,
-      "sha256": "d524e332585e0138f03c612e21838bbe9b3163b0609096d741e8485089fa87ec"
+      "path": "site/assets/index-R8K5vmlS.js",
+      "bytes": 549016,
+      "sha256": "6e04bf93d6847e0b1564ee4cd57d35ab3c9921167bc95d9dff6834dc670828b5"
     },
     {
       "path": "site/brand/brand-emblem-original.jpeg",
@@ -53,6 +58,11 @@
       "sha256": "a71fc428e8cbae97c14f0606731fc40091d13122c8efa5fb28b053c94e6fea6c"
     },
     {
+      "path": "site/icons/apple-touch-icon-v2.png",
+      "bytes": 54007,
+      "sha256": "90a7effd9a6841a276133d8c073c6b275c8f5e4f445cc12f12516163c37d4bf7"
+    },
+    {
       "path": "site/icons/icon-180.png",
       "bytes": 54007,
       "sha256": "90a7effd9a6841a276133d8c073c6b275c8f5e4f445cc12f12516163c37d4bf7"
@@ -74,8 +84,13 @@
     },
     {
       "path": "site/index.html",
-      "bytes": 892,
-      "sha256": "d42b1617be3047382564c3c885c4d8079bb94e903e716f491eaa6767fedbf177"
+      "bytes": 1096,
+      "sha256": "11041c3310ecf410cfc7efa8ee323fcdf601b440796ae7c19708615c12cff285"
+    },
+    {
+      "path": "site/install.html",
+      "bytes": 1096,
+      "sha256": "11041c3310ecf410cfc7efa8ee323fcdf601b440796ae7c19708615c12cff285"
     },
     {
       "path": "site/manifest.webmanifest",
@@ -89,8 +104,8 @@
     },
     {
       "path": "site/sw.js",
-      "bytes": 1922,
-      "sha256": "28f250b2adf87356c575113dd56afa83812362dcf8baa77bf320d4e96c175f87"
+      "bytes": 2025,
+      "sha256": "d398cae0e8965c9011748fe6486a9768f521664da8355352cc0dae47b8f784da"
     }
   ]
 }
