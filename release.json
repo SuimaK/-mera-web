@@ -1,0 +1,96 @@
+{
+  "version": "0.6.0",
+  "basePath": "/-mera-web/",
+  "files": [
+    {
+      "path": "site/assets/index-BG2A2p_z.css",
+      "bytes": 9694,
+      "sha256": "95a47ecd8ecea2bf1fd178d7d84504aa938497dc65fadff7b4a7969a77afef7b"
+    },
+    {
+      "path": "site/assets/index-BendVcGr.js",
+      "bytes": 548538,
+      "sha256": "d524e332585e0138f03c612e21838bbe9b3163b0609096d741e8485089fa87ec"
+    },
+    {
+      "path": "site/brand/brand-emblem-original.jpeg",
+      "bytes": 464091,
+      "sha256": "c8f620cea6b64ad5165dc9ddfea3aa8294c757b1300e41632877678db0d10d6b"
+    },
+    {
+      "path": "site/design/hero-astro.webp",
+      "bytes": 8894,
+      "sha256": "cbdcf4417d859127899f88e6eebd179da6dfba610bbad605747b341939a17ff7"
+    },
+    {
+      "path": "site/design/hero-care.webp",
+      "bytes": 57972,
+      "sha256": "113199274e55495713a719ad6d0f837e4327d6f1559e6a2ad2a2758efac552a1"
+    },
+    {
+      "path": "site/design/hero-food.webp",
+      "bytes": 20256,
+      "sha256": "4605bf9e62e91d62ea09f73b7a919e586a1387aae48d56c4e088c70ba18b69ac"
+    },
+    {
+      "path": "site/design/hero-home.webp",
+      "bytes": 59056,
+      "sha256": "72f66edb8ee32a5ff458f727cb68542d9f398da4159e062d14933dc13ebc7813"
+    },
+    {
+      "path": "site/design/icons.svg",
+      "bytes": 2838,
+      "sha256": "ca7d567bd5084629d34a1e9330e2aeb3dca50044ffe0a05896ea07326419a0d8"
+    },
+    {
+      "path": "site/design/landscape.webp",
+      "bytes": 12212,
+      "sha256": "9885fd0d50a8c3c498b5d0751722b5c0d3565770875c403436e0089c0dfaf248"
+    },
+    {
+      "path": "site/design/rose-stone.webp",
+      "bytes": 42774,
+      "sha256": "a71fc428e8cbae97c14f0606731fc40091d13122c8efa5fb28b053c94e6fea6c"
+    },
+    {
+      "path": "site/icons/icon-180.png",
+      "bytes": 54007,
+      "sha256": "90a7effd9a6841a276133d8c073c6b275c8f5e4f445cc12f12516163c37d4bf7"
+    },
+    {
+      "path": "site/icons/icon-192.png",
+      "bytes": 60867,
+      "sha256": "00fa3033bae96ed8711c7423c52d31b0ca9858bb1eda9dcaa78ce677e2bfb5d3"
+    },
+    {
+      "path": "site/icons/icon-512.png",
+      "bytes": 389955,
+      "sha256": "52246be2509d240cf99c8355e70b8b2f91fd831337e125dde8a4a32aef186089"
+    },
+    {
+      "path": "site/icons/maskable-512.png",
+      "bytes": 135452,
+      "sha256": "cf095f2c314457f33f4d9ed841dc2d842e3da1b202ec66c81ba53e1b48064a6e"
+    },
+    {
+      "path": "site/index.html",
+      "bytes": 892,
+      "sha256": "d42b1617be3047382564c3c885c4d8079bb94e903e716f491eaa6767fedbf177"
+    },
+    {
+      "path": "site/manifest.webmanifest",
+      "bytes": 723,
+      "sha256": "9ff0d782b51d9dddac23091d49ac466062e647d07f83960bf3fe46303cf60389"
+    },
+    {
+      "path": "site/principles.png",
+      "bytes": 105898,
+      "sha256": "1742d91ef8876998662675dfdcca033fe2c04604924db75c477ac72b2dd67085"
+    },
+    {
+      "path": "site/sw.js",
+      "bytes": 1922,
+      "sha256": "28f250b2adf87356c575113dd56afa83812362dcf8baa77bf320d4e96c175f87"
+    }
+  ]
+}
