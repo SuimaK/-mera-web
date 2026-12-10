@@ -1,5 +1,5 @@
 {
-  "version": "0.6.1",
+  "version": "0.7.1",
   "basePath": "/-mera-web/",
   "files": [
     {
@@ -8,14 +8,59 @@
       "sha256": "90a7effd9a6841a276133d8c073c6b275c8f5e4f445cc12f12516163c37d4bf7"
     },
     {
-      "path": "site/assets/index-BG2A2p_z.css",
-      "bytes": 9694,
-      "sha256": "95a47ecd8ecea2bf1fd178d7d84504aa938497dc65fadff7b4a7969a77afef7b"
+      "path": "site/assets/cormorant-garamond-cyrillic-ext-wght-normal-Bg62sWL9.woff2",
+      "bytes": 23416,
+      "sha256": "a4d7cf345b8091e1d2c8c5c8fa3bd0f9bb9d00bc8988185471db398ddb5ae4c4"
     },
     {
-      "path": "site/assets/index-R8K5vmlS.js",
-      "bytes": 549016,
-      "sha256": "6e04bf93d6847e0b1564ee4cd57d35ab3c9921167bc95d9dff6834dc670828b5"
+      "path": "site/assets/cormorant-garamond-cyrillic-wght-normal-BWCqVJN0.woff2",
+      "bytes": 21168,
+      "sha256": "017fab69b4be8ffc08ca312823327989ade6dc3d948f0afa125e12ec2e5e7ca1"
+    },
+    {
+      "path": "site/assets/cormorant-garamond-latin-ext-wght-normal-ltf1AbuM.woff2",
+      "bytes": 33736,
+      "sha256": "cfa9a397d86f66c5c51775a2500a712d5f632a04f0c5eca6930dfaf612d4566d"
+    },
+    {
+      "path": "site/assets/cormorant-garamond-latin-wght-normal-CUoBjw-S.woff2",
+      "bytes": 37640,
+      "sha256": "d80df8ff5aecd299a61549f9e29ab1ed0b9b05f4ea71d50fe978e07d5240b235"
+    },
+    {
+      "path": "site/assets/cormorant-garamond-vietnamese-wght-normal-CDLFB6hb.woff2",
+      "bytes": 11220,
+      "sha256": "6252e819a7665ae512c2d046308a9016ada63c06d0d8f96984c4b29f6c9e1bd2"
+    },
+    {
+      "path": "site/assets/golos-text-cyrillic-ext-wght-normal-hICkpzq7.woff2",
+      "bytes": 17508,
+      "sha256": "70cf502d77aa23c8a573db8853f20a8db705d18414d170f257a9e939113aad47"
+    },
+    {
+      "path": "site/assets/golos-text-cyrillic-wght-normal-mKek_fSS.woff2",
+      "bytes": 22032,
+      "sha256": "17d048ca05cb1218af3c0d6dcdf882989e6d1cc5dcb598ea50eaf54850ff7229"
+    },
+    {
+      "path": "site/assets/golos-text-latin-ext-wght-normal-B-I5lbAQ.woff2",
+      "bytes": 19180,
+      "sha256": "05befabe4813f41238ce6ea4f5ecd6b758591e9ef2f303a9932bff68ba66dc66"
+    },
+    {
+      "path": "site/assets/golos-text-latin-wght-normal-BS5oQT7X.woff2",
+      "bytes": 37916,
+      "sha256": "9a69d0aa4734c4022224c002a3d944a702e0204972a49d892789f5668b922c2a"
+    },
+    {
+      "path": "site/assets/index-9bXggoMH.js",
+      "bytes": 572875,
+      "sha256": "099a6983ba8f2bc862d62850a1eaef438cb7f6c8c81650ca7fd98c9c367043f4"
+    },
+    {
+      "path": "site/assets/index-ljwfd9C6.css",
+      "bytes": 13033,
+      "sha256": "778681b53f11d876788b6e1f2966adae251ee4950f1efd0f8a383c42cf10ef2d"
     },
     {
       "path": "site/brand/brand-emblem-original.jpeg",
@@ -58,6 +103,16 @@
       "sha256": "a71fc428e8cbae97c14f0606731fc40091d13122c8efa5fb28b053c94e6fea6c"
     },
     {
+      "path": "site/fonts/OFL-Cormorant-Garamond.txt",
+      "bytes": 4504,
+      "sha256": "732f37009943e7f4378cf37113c9bcc4716af002a8583511aa91ed5d37683e73"
+    },
+    {
+      "path": "site/fonts/OFL-Golos-Text.txt",
+      "bytes": 4392,
+      "sha256": "54dcae300688bccf111e43c818a6ee2261d10fc8d7eb5b9c9aa2a1e9b03189c9"
+    },
+    {
       "path": "site/icons/apple-touch-icon-v2.png",
       "bytes": 54007,
       "sha256": "90a7effd9a6841a276133d8c073c6b275c8f5e4f445cc12f12516163c37d4bf7"
@@ -85,12 +140,12 @@
     {
       "path": "site/index.html",
       "bytes": 1096,
-      "sha256": "11041c3310ecf410cfc7efa8ee323fcdf601b440796ae7c19708615c12cff285"
+      "sha256": "2aa34f79b6ca13e3b87726024ab7bc021d846b69d1e417edec30f1079af7ece0"
     },
     {
       "path": "site/install.html",
       "bytes": 1096,
-      "sha256": "11041c3310ecf410cfc7efa8ee323fcdf601b440796ae7c19708615c12cff285"
+      "sha256": "2aa34f79b6ca13e3b87726024ab7bc021d846b69d1e417edec30f1079af7ece0"
     },
     {
       "path": "site/manifest.webmanifest",
@@ -98,14 +153,14 @@
       "sha256": "9ff0d782b51d9dddac23091d49ac466062e647d07f83960bf3fe46303cf60389"
     },
     {
-      "path": "site/principles.png",
-      "bytes": 105898,
-      "sha256": "1742d91ef8876998662675dfdcca033fe2c04604924db75c477ac72b2dd67085"
+      "path": "site/principles.jpg",
+      "bytes": 358159,
+      "sha256": "fe5e978d9e552d572184714e002ca44040a9e30f1a06c9a9ec043fcef5f7c872"
     },
     {
       "path": "site/sw.js",
-      "bytes": 2025,
-      "sha256": "d398cae0e8965c9011748fe6486a9768f521664da8355352cc0dae47b8f784da"
+      "bytes": 2758,
+      "sha256": "1593e4947b9d7045faf7a539df08a5ae251550294f412070bbfb6902621c385a"
     }
   ]
 }
