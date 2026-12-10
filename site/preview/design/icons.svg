@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<symbol id="home" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8v10h-6v-7H9v7H3z"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 5Q8 2 3 4v16q5-2 9 1 4-3 9-1V4q-5-2-9 1v16M6 8l3 1M15 9l3-1"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="m12 2 2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></symbol>
+<symbol id="bowl" viewBox="0 0 24 24"><path d="M3 12h18q-1 7-6 8H9q-5-1-6-8ZM9 12Q4 8 7 5q5 1 5 7m0 0q1-7 7-8 1 6-7 8M9 22h6"/></symbol>
+<symbol id="lotus" viewBox="0 0 24 24"><path d="M12 20C4 18 2 13 3 10q5 0 9 10Zm0 0c8-2 10-7 9-10q-5 0-9 10Zm0 0C6 13 9 7 12 3c3 4 6 10 0 17ZM7 13 5 6q4 1 5 3m7 4 2-7q-4 1-5 3"/></symbol>
+<symbol id="stones" viewBox="0 0 24 24"><ellipse cx="12" cy="19" rx="9" ry="3"/><ellipse cx="12" cy="12" rx="6" ry="4"/><ellipse cx="12" cy="5" rx="4" ry="3"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M19 18A10 10 0 0 1 9 3a10 10 0 1 0 10 15Z"/></symbol>
+<symbol id="leaf" viewBox="0 0 24 24"><path d="M4 21Q10 10 20 3 24 17 10 17M10 17Q1 17 3 7q8 0 9 7"/></symbol>
+<symbol id="ring" viewBox="0 0 24 24"><circle cx="12" cy="15" r="7"/><path d="m7 5 2-3h6l2 3-5 6zM7 5h10"/></symbol>
+<symbol id="candle" viewBox="0 0 24 24"><path d="M12 2q-7 7 0 9 7-2 0-9ZM4 13h16q-1 6-6 7h-4q-5-1-6-7Z"/></symbol>
+<symbol id="palette" viewBox="0 0 24 24"><path d="M12 2C2 2 1 13 5 18q3 4 7 3c4 0 0-5 4-5h2c7-1 3-14-6-14Z"/><circle cx="7" cy="9" r="1"/><circle cx="11" cy="6" r="1"/><circle cx="16" cy="8" r="1"/><circle cx="6" cy="14" r="1"/></symbol>
+<symbol id="cup" viewBox="0 0 24 24"><path d="M4 10h13v6q0 5-6 5t-7-5zm13 1h2q5 0 1 5h-3M8 7q-2-2 0-4m4 4q-2-2 0-4M2 22h19"/></symbol>
+<symbol id="saturn" viewBox="0 0 24 24"><path d="M8 2v17M3 7h10M8 13c4-5 10-3 10 2 0 3-4 5-4 7"/></symbol>
+<symbol id="jupiter" viewBox="0 0 24 24"><path d="M5 8C1 1 17 0 14 9c-1 4-6 6-10 9h18M18 3v19"/></symbol>
+<symbol id="venus" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M12 14v8M8 19h8"/></symbol>
+<symbol id="mercury" viewBox="0 0 24 24"><circle cx="12" cy="10" r="5"/><path d="M6 2q0 5 6 3 6 2 6-3M12 15v7M8 19h8"/></symbol>
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 11h18"/></symbol>
+<symbol id="planet" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><ellipse cx="12" cy="12" rx="12" ry="3" transform="rotate(-30 12 12)"/></symbol>
+</svg>
