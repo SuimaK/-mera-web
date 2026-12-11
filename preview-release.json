@@ -1,5 +1,5 @@
 {
-  "version": "0.8.1",
+  "version": "0.8.2",
   "basePath": "/-mera-web/preview/",
   "files": [
     {
@@ -53,14 +53,14 @@
       "sha256": "9a69d0aa4734c4022224c002a3d944a702e0204972a49d892789f5668b922c2a"
     },
     {
-      "path": "site/preview/assets/index-BiqhFa32.css",
-      "bytes": 14409,
-      "sha256": "fc28aed680bddf3e99cefbbef5b5d93f5a0bc9f79213f82a036b337c95033db2"
+      "path": "site/preview/assets/index-BbGguYot.js",
+      "bytes": 642392,
+      "sha256": "d21d84a8f15eb512b5fd076abaa3b826512222893dcd87fad598250f297bb6b8"
     },
     {
-      "path": "site/preview/assets/index-CZahNGvU.js",
-      "bytes": 632459,
-      "sha256": "629a284f854ba7d5b16a8ebe936882d747c130486d5f3c0c2cdd0f7377bf6bb3"
+      "path": "site/preview/assets/index-DeLXx_yw.css",
+      "bytes": 18210,
+      "sha256": "bc4e9f9d57f962decef9a69c25d142b010f96b96166ff04e3c0d581385e73493"
     },
     {
       "path": "site/preview/brand/brand-emblem-original.jpeg",
@@ -89,8 +89,8 @@
     },
     {
       "path": "site/preview/design/icons.svg",
-      "bytes": 2838,
-      "sha256": "ca7d567bd5084629d34a1e9330e2aeb3dca50044ffe0a05896ea07326419a0d8"
+      "bytes": 3297,
+      "sha256": "2b9b20fb93fcdf6935781ecdfc7e53ca1e69ce03448e75cffd2789a0d1566a20"
     },
     {
       "path": "site/preview/design/landscape.webp",
@@ -140,12 +140,12 @@
     {
       "path": "site/preview/index.html",
       "bytes": 1136,
-      "sha256": "00dbc8d8399829bbc5eace1550a1fd863ceaf52bd3240040ed9df9a8d52e1282"
+      "sha256": "094a312cbd2a6d03ada76601bfa5e64b1633bd2e8b568168009d9a5287500844"
     },
     {
       "path": "site/preview/install.html",
       "bytes": 1136,
-      "sha256": "00dbc8d8399829bbc5eace1550a1fd863ceaf52bd3240040ed9df9a8d52e1282"
+      "sha256": "094a312cbd2a6d03ada76601bfa5e64b1633bd2e8b568168009d9a5287500844"
     },
     {
       "path": "site/preview/manifest.webmanifest",
@@ -160,7 +160,7 @@
     {
       "path": "site/preview/sw.js",
       "bytes": 3024,
-      "sha256": "e255bbc388492319f1e6c6abcec0fc2ce6f7e33bfac4b260e72e2f2a2d780cfc"
+      "sha256": "870b7c03da6ca63116d7f5a3edeab21be34747a58d314769900f7a0fb893275f"
     }
   ]
 }
