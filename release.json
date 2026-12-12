@@ -1,5 +1,5 @@
 {
-  "version": "0.8.0",
+  "version": "0.8.6",
   "basePath": "/-mera-web/",
   "files": [
     {
@@ -53,14 +53,14 @@
       "sha256": "9a69d0aa4734c4022224c002a3d944a702e0204972a49d892789f5668b922c2a"
     },
     {
-      "path": "site/assets/index-COOG44B2.css",
-      "bytes": 13635,
-      "sha256": "deebed4e8021249f3a15817cc70758248ea3f86e5d78c60234ea01942650faaf"
+      "path": "site/assets/index-BSHW1bwq.js",
+      "bytes": 653216,
+      "sha256": "fa95d180015c0447ab79c1cce9b3d706b0c3a43a799396c181b7b942a7e127a9"
     },
     {
-      "path": "site/assets/index-Dq0IK-yr.js",
-      "bytes": 595834,
-      "sha256": "ad95f35934750ea17bfe3ff3da1cd442f87d290df8980caf57d5429581f09183"
+      "path": "site/assets/index-lcSB8BLT.css",
+      "bytes": 19555,
+      "sha256": "f098b6820afd5482b700c4d7925196e62e464977742b4b8764d153b408539124"
     },
     {
       "path": "site/brand/brand-emblem-original.jpeg",
@@ -89,8 +89,8 @@
     },
     {
       "path": "site/design/icons.svg",
-      "bytes": 2838,
-      "sha256": "ca7d567bd5084629d34a1e9330e2aeb3dca50044ffe0a05896ea07326419a0d8"
+      "bytes": 3297,
+      "sha256": "2b9b20fb93fcdf6935781ecdfc7e53ca1e69ce03448e75cffd2789a0d1566a20"
     },
     {
       "path": "site/design/landscape.webp",
@@ -140,12 +140,12 @@
     {
       "path": "site/index.html",
       "bytes": 1096,
-      "sha256": "6bec10bfebb0ebcb3194618685f94364b2f98d47e00418b23add884115ac0a6c"
+      "sha256": "56ded145f50cae0f444c80d1c80c304f1186449b7ca8f1405853324598391445"
     },
     {
       "path": "site/install.html",
       "bytes": 1096,
-      "sha256": "6bec10bfebb0ebcb3194618685f94364b2f98d47e00418b23add884115ac0a6c"
+      "sha256": "56ded145f50cae0f444c80d1c80c304f1186449b7ca8f1405853324598391445"
     },
     {
       "path": "site/manifest.webmanifest",
@@ -160,7 +160,7 @@
     {
       "path": "site/sw.js",
       "bytes": 2758,
-      "sha256": "047475c830d7f636f1b28f7f272b0cb4e48ae4ab9e7565cc6c0cd1f726124110"
+      "sha256": "8e323910b18bfb8cd3b2bd44da1a29ee7b3e72c67529aa36ddb47bde44283ca9"
     }
   ]
 }
