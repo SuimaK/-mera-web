@@ -18,5 +18,5 @@ https://suimak.github.io/-mera-web/.
 
 ## Проверочная версия
 
-Версия 0.8.4: https://suimak.github.io/-mera-web/preview/
+Версия 0.8.5: https://suimak.github.io/-mera-web/preview/
 Тестовая версия использует отдельное локальное хранилище; данные основной установки не меняются. Персональный JSON загружается только на устройстве.
