@@ -1,5 +1,5 @@
 {
-  "version": "0.8.7",
+  "version": "0.8.9",
   "basePath": "/-mera-web/",
   "files": [
     {
@@ -53,14 +53,14 @@
       "sha256": "9a69d0aa4734c4022224c002a3d944a702e0204972a49d892789f5668b922c2a"
     },
     {
-      "path": "site/assets/index-lcSB8BLT.css",
-      "bytes": 19555,
-      "sha256": "f098b6820afd5482b700c4d7925196e62e464977742b4b8764d153b408539124"
+      "path": "site/assets/index-BsnuHdOs.js",
+      "bytes": 688763,
+      "sha256": "3bdf7c05cc3b4e9e6b61c1391c317ec6dea57a6dc7ded213b150a2d7b3c73262"
     },
     {
-      "path": "site/assets/index-v1D-5CVA.js",
-      "bytes": 656093,
-      "sha256": "f308aafe5b19fe75d7819d4cbe602b672d97d0efa03ad3d7dcb7580354681144"
+      "path": "site/assets/index-vXZfKy8f.css",
+      "bytes": 26124,
+      "sha256": "bba41dcb8138009aaafc0e961613f982455a2142c6edefc12dce373b2a7c68d6"
     },
     {
       "path": "site/brand/brand-emblem-original.jpeg",
@@ -139,18 +139,18 @@
     },
     {
       "path": "site/index.html",
-      "bytes": 1096,
-      "sha256": "370892504af18d49c06e373330bc0b9500f65084c548aa5fb963dc183d4eb36e"
+      "bytes": 1325,
+      "sha256": "1c4fbbe5f7b6f34273bec8adaa5531792df009058ffdf3ae4a0a109248ef2aea"
     },
     {
       "path": "site/install.html",
-      "bytes": 1096,
-      "sha256": "370892504af18d49c06e373330bc0b9500f65084c548aa5fb963dc183d4eb36e"
+      "bytes": 1325,
+      "sha256": "1c4fbbe5f7b6f34273bec8adaa5531792df009058ffdf3ae4a0a109248ef2aea"
     },
     {
       "path": "site/manifest.webmanifest",
-      "bytes": 723,
-      "sha256": "9ff0d782b51d9dddac23091d49ac466062e647d07f83960bf3fe46303cf60389"
+      "bytes": 928,
+      "sha256": "04ef726de50a11e0e68d9dd34cab983c30ca8bdb82553a055207f996091bb335"
     },
     {
       "path": "site/principles.jpg",
@@ -160,7 +160,7 @@
     {
       "path": "site/sw.js",
       "bytes": 2758,
-      "sha256": "82b6a8e35c5b164bbb1dc972a6b8f75ee90aca952d066bb73f6e3693296252db"
+      "sha256": "b8ff50d957824f72ecfe9faeba6c900c8e6fd97379940467a756af31ea0be9ae"
     }
   ]
 }
