@@ -1,5 +1,5 @@
 {
-  "version": "0.8.10",
+  "version": "0.8.11",
   "basePath": "/-mera-web/preview/",
   "files": [
     {
@@ -53,9 +53,9 @@
       "sha256": "9a69d0aa4734c4022224c002a3d944a702e0204972a49d892789f5668b922c2a"
     },
     {
-      "path": "site/preview/assets/index-CAW-VsFZ.js",
-      "bytes": 691550,
-      "sha256": "f604b2da342680b14396af72d212c7403a5b3e0c025563383fe7ab7e3d66f682"
+      "path": "site/preview/assets/index-CBKEqfoR.js",
+      "bytes": 691415,
+      "sha256": "c4c9b0cc2b5e9467ba53844b3d589e2659952165b46262744ca393ad492b1806"
     },
     {
       "path": "site/preview/assets/index-CaS_ctHT.css",
@@ -140,12 +140,12 @@
     {
       "path": "site/preview/index.html",
       "bytes": 1365,
-      "sha256": "84461cb7a524184b9ff2d902425aad89eeb3454c541475472e06910f3033116f"
+      "sha256": "2467525a4646e9c082a84099be1b8959bf460647d9cf29ab7d099d20b788cd7b"
     },
     {
       "path": "site/preview/install.html",
       "bytes": 1365,
-      "sha256": "84461cb7a524184b9ff2d902425aad89eeb3454c541475472e06910f3033116f"
+      "sha256": "2467525a4646e9c082a84099be1b8959bf460647d9cf29ab7d099d20b788cd7b"
     },
     {
       "path": "site/preview/manifest.webmanifest",
@@ -160,7 +160,7 @@
     {
       "path": "site/preview/sw.js",
       "bytes": 3024,
-      "sha256": "1b254f19aa8de8fcb6b23636c5440c5a249e9c42fea16c1cce57bd49f58994fc"
+      "sha256": "c457094305774a3e9e45e7c97e755e5f11d7b723e08e5251cba28dfce17d0d92"
     }
   ]
 }
