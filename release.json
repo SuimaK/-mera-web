@@ -1,5 +1,5 @@
 {
-  "version": "0.8.12",
+  "version": "0.8.13",
   "basePath": "/-mera-web/",
   "files": [
     {
@@ -53,14 +53,14 @@
       "sha256": "9a69d0aa4734c4022224c002a3d944a702e0204972a49d892789f5668b922c2a"
     },
     {
-      "path": "site/assets/index-C0cRnH2m.css",
-      "bytes": 28005,
-      "sha256": "19b2930eef43db8ca99cc43490f3e51f5c3b812611b43d44353b934940a870d4"
+      "path": "site/assets/index-BQloI4L0.js",
+      "bytes": 691266,
+      "sha256": "756e42f102e148dce62cd82f56fbbc589e4feaf8dca73b2f7ada1f0d6c19719b"
     },
     {
-      "path": "site/assets/index-p-i9Z65-.js",
-      "bytes": 690673,
-      "sha256": "37c5c49ca4b9d6feb8e4f5fcc8bc7e31ba01ed4995a935a0f6502000dd443166"
+      "path": "site/assets/index-BcgZB2b3.css",
+      "bytes": 28109,
+      "sha256": "5ea8376d6b4ea2347754e47ba689e124e05f539d7f8bcd3ad39a90b83270e781"
     },
     {
       "path": "site/brand/brand-emblem-original.jpeg",
@@ -140,12 +140,12 @@
     {
       "path": "site/index.html",
       "bytes": 1325,
-      "sha256": "3897578e446c4e19eed8a2c8535b63e47939a44abf7d9b908c985c80c3e8126c"
+      "sha256": "7b41076fe728621bf4eab290ea88a962654df5db3aee1830e979cdf0f4918b1b"
     },
     {
       "path": "site/install.html",
       "bytes": 1325,
-      "sha256": "3897578e446c4e19eed8a2c8535b63e47939a44abf7d9b908c985c80c3e8126c"
+      "sha256": "7b41076fe728621bf4eab290ea88a962654df5db3aee1830e979cdf0f4918b1b"
     },
     {
       "path": "site/manifest.webmanifest",
@@ -160,7 +160,7 @@
     {
       "path": "site/sw.js",
       "bytes": 2758,
-      "sha256": "9841947118e76bb6a3323433b3614ad0a13adc7dee13b10624ea36af687a9cf7"
+      "sha256": "1c2f774908dbf972fea2d3d05c697282906b94b475aa1d9c6d73d0993c1c3796"
     }
   ]
 }
